@@ -1,7 +1,11 @@
-Welcome to the Education & Outreach wiki!
+Welcome to the CyVerse Education & Outreach wiki!
 
-This is where we will create collaborate on the planning of Software Carpentry workshops.
+This is where we will collaborate on the planning of Software Carpentry workshops.
 
-We will public finished material to the GitHub pages site for this repository.
+We will publicize finished material to the GitHub pages site for this repository. (Instructions to come.)
 
-For now start creating wiki pages and start editing.
+For now start creating wiki pages for the curriculum and start editing.
+
+Have fun!
+
+P.S. Remember that everything on here is public, and that we are ambassadors for CyVerse, The University of Arizona and Software Carpentry.
