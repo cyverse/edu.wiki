@@ -5,7 +5,7 @@
 **Where:** UA Campus (exact location TBD)  
 **How:** Apply at [https://cyverse-dsc.eventbrite.com/](https://cyverse-dsc.eventbrite.com/)  
 
-As computing skills are becoming increasingly important and essential for researchers, the Software and Data Carpentry foundations ( [http://software-carpentry.org/](http://software-carpentry.org/), [http://www.datacarpentry.org/](http://www.datacarpentry.org/)) have been playing major roles in professional development in practical and technical computing. Since 1998 volunteers have been teaching researchers in science, engineering, medicine, and related disciplines the essential computing skills they need to get more done in less time, and with less pain. 
+As computing skills are becoming increasingly important and essential for researchers, the Software and Data Carpentry foundations ([http://software-carpentry.org/](http://software-carpentry.org/), [http://www.datacarpentry.org/](http://www.datacarpentry.org/)) have been playing major roles in professional development in practical and technical computing. Since 1998 volunteers have been teaching researchers in science, engineering, medicine, and related disciplines the essential computing skills they need to get more done in less time, and with less pain. 
  
 CyVerse (formerly iPlant Collaborative), the BIO5 Institute and the University Libraries are proud to present another workshop on June 11/12 on the UA campus.
  
