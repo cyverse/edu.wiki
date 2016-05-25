@@ -13,7 +13,7 @@ The workshop targets graduate students, postdocs, technicians, and faculty; unde
 
 * Automate repetitive tasks in the Unix shell.
 * Program in Python or R to make analyses reproducible.
-* Track, manage and share your work with git.
+* Track, manage and share your work with Git.
 * Store and share your data on/through CyVerse’s Data Store or GitHub.
 * Analyze data using cloud computing.
 
