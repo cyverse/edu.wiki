@@ -36,3 +36,8 @@
 - <http://software-carpentry.org/lessons/>
 - <http://swcarpentry.github.io/shell-novice/reference.html>
 - <http://swcarpentry.github.io/shell-novice/>
+- Shell Katas
+  - <http://web.cs.sunyit.edu/~realemj/cs307/slides/CS_307_Fall_2014_03_IntroToShell.pdf>
+  - <http://web.cs.sunyit.edu/~realemj/cs307/slides/CS_307_Fall_2014_EXAM_01_KATAS.pdf>
+  - <http://web.cs.sunyit.edu/~realemj/cs307/slides/CS_307_Fall_2014_EXAM_02_KATAS.pdf>
+  - More: <https://encrypted.google.com/search?hl=en&q=kata%20bash%20unix%20shell#hl=en&q=unix+shell+site:web.cs.sunyit.edu>
