@@ -1,6 +1,6 @@
-(DRAFT, WIP)
+*(DRAFT, WIP)*
 
-TODO:
+## TODO
 
 - [x] Tania & Julian meet to talk about our Unix Shell lesson plan
 - [x] Julian set up a GitHub repository with a wiki for collaboration on planning
