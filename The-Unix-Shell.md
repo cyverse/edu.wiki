@@ -8,11 +8,13 @@
 - [ ] Meet with Victor to discuss our approach
 - [x] Clarify the allotted time for Unix Shell - 2 hours
 - [ ] Clarify the scope of our Unix Shell curriculum
+  - [ ] Decide if we want to use the same dataset as all the other modules
   - Should include pulling Andre's dataset from GitHub
   - Modify/clean this dataset using shell commands
   - Upload modified dataset to CyVerse Data Store using iCommands
 - [ ] Clarify the fields of study and level of knowledge of participants
   - [ ] Get the information from Uwe
+  - [ ] Decide on whether we should mix people of different skill levels and different fields of study
   - Mostly biologists and biomedical research folks
   - Also some physicists and astronomy
   - Might want to give the people who already know Shell something to do
