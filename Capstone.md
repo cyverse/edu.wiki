@@ -22,3 +22,11 @@ Idealy the workflow will be such to cover the major topics:
 2. Whichever student finishes first will push their script to the repo
 3. The other student, when they finish, will need to prepare to push and pull. They will then deal with any merge conflicts and push the script (which should now produce 2 plots when ran).
 4. The student that pushed first now pulls and deals with any merge conflicts so now both students have a script that produces 2 plots.
+
+
+
+# Possible Data Sets:
+* Titanic: https://github.com/amercer1/titanic_data_exploration.git
+* GDP/Gapminder: http://www.gapminder.org/data/
+* 
+* 
