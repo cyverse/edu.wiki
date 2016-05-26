@@ -8,6 +8,9 @@
 - [ ] Meet with Victor to discuss our approach
 - [ ] Clarify the allotted time for Unix Shell
 - [ ] Clarify the scope of our Unix Shell curriculum
+- [ ] Clarify the level of knowledge of participants
+- [ ] Decide on a goal, to make it worthwhile learning and remembering the Shell
+- [ ] Think about giving/finding participants a set 'deliberate practice' exercises for them to keep their Shell skills honed
 - [ ] Prepare our lesson
 - [ ] Dry-run with Victor
 - [ ] Talk to Naupaka
