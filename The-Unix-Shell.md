@@ -12,6 +12,7 @@
   - Should include pulling Andre's dataset from GitHub
   - Modify/clean this dataset using shell commands
   - Upload modified dataset to CyVerse Data Store using iCommands
+  - Push modified dataset to their own GitHub repository
 - [ ] Clarify the fields of study and level of knowledge of participants
   - [ ] Get the information from Uwe
   - [ ] Decide on whether we should mix people of different skill levels and different fields of study
