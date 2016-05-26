@@ -6,13 +6,22 @@
 - [x] Julian set up a GitHub repository with a wiki for collaboration on planning
 - [ ] Go over the Software Carpentry lessons for the Unix Shell
 - [ ] Meet with Victor to discuss our approach
-- [ ] Clarify the allotted time for Unix Shell
+- [x] Clarify the allotted time for Unix Shell - 2 hours
 - [ ] Clarify the scope of our Unix Shell curriculum
-- [ ] Clarify the level of knowledge of participants
+  - Should include pulling Andre's dataset from GitHub
+  - Modify/clean this dataset using shell commands
+  - Upload modified dataset to CyVerse Data Store using iCommands
+- [ ] Clarify the fields of study and level of knowledge of participants
+  - [ ] Get the information from Uwe
+  - Mostly biologists and biomedical research folks
+  - Also some physicists and astronomy
+  - Might want to give the people who already know Shell something to do
+    - Katas? Advanced exercises? Helping other people?
 - [ ] Decide on a goal, to make it worthwhile learning and remembering the Shell
 - [ ] Think about giving/finding participants a set 'deliberate practice' exercises for them to keep their Shell skills honed
 - [ ] Prepare our lesson
 - [ ] Dry-run with Victor
+  - Invite novices to participate as test audience member
 - [ ] Talk to Naupaka
 - [ ] Talk to Uwe about how to demonstrate pushing data to the CyVerse Data Store using command line tools
 
