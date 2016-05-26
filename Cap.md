@@ -1,1 +1,24 @@
 hi
+
+
+I think for the capstone students will want to go through the majority of the processes with a new set of data. Each group will share a git repo on github, as well if possible share a datastore (I believe this is easily doable with sharing a url?) with a data set of their choosing. They will do all of this in the atmosphere unless mentioned otherwise (likely at the end to demonstrate being able to transfer data from a repo between atmo and local).
+
+Idealy the workflow will be such to cover the major topics:
+
+# Commandline:
+1. They will get an initial folder linked to a git repo and their partner
+2. Each student will pull in the data they are interested in using and put in a folder they make called raw_data
+3. They will check their data on the commandline to make sure it looks good.
+4. Each student will push their chosen data file to the datastore
+
+# Python Data Wrangling:
+1. Pull data into Pandas and check it for consistency
+2. Repair anything inconsistent in the data
+3. Each or one student will start a script called 'scw_june_teamnumber.py' with proper annotation at the beginning
+4. Student(s) will push this script to their repo
+
+# Python Data Viz:
+1. Each student works on their script making a plot of the data they are interested in (if need be we can assign the plot)
+2. Whichever student finishes first will push their script to the repo
+3. The other student, when they finish, will need to prepare to push and pull. They will then deal with any merge conflicts and push the script (which should now produce 2 plots when ran).
+4. The student that pushed first now pulls and deals with any merge conflicts so now both students have a script that produces 2 plots.
