@@ -1,0 +1,1 @@
+Setting up a Software Carpentry Etherpad: http://pad.software-carpentry.org/
