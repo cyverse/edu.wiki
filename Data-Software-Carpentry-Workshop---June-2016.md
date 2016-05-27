@@ -17,7 +17,7 @@ The workshop targets graduate students, postdocs, technicians, and faculty; unde
 * Store and share your data on/through CyVerse’s Data Store or GitHub.
 * Analyze data using cloud computing.
 
-Workshop participation is free.
+Workshop participation is free. Notes will be taken in an [etherpad](http://pad.software-carpentry.org/Data_Software_Carpentry_June11-12_2016_UA) which will be available to everyone
  
 Register ASAP as Software Carpentry workshops fill fast!
  
