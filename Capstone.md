@@ -5,27 +5,29 @@ I think for the capstone students will want to go through the majority of the pr
 
 Idealy the workflow will be such to cover the major topics:
 
-# Commandline:
-1. They will get an initial folder linked to a git repo and their partner
-2. Each student will pull in the data they are interested in using and put in a folder they make called raw_data
-3. They will check their data on the commandline to make sure it looks good.
-4. Each student will push their chosen data file to the datastore
+### Atmosphere:
+1. What is atmosphere (Travis or Dhiraj)
+2. What is the datastore (Travis or Dhiraj)
 
-# Python Data Wrangling:
-1. Pull data into Pandas and check it for consistency
-2. Repair anything inconsistent in the data
+### Commandline:
+1. Each student will get an initial folder linked to a git repo and their partner
+2. Each student will pull in the data they are interested in using or are given for the capstone (depending on when we decide) and put in a folder they make called raw_data
+3. Students will check their data on the commandline to make sure it looks good. We will need to decide if the data the use will have issues visible (within the first or last few lines) from the commandline or not
+4. Each student will push their (chosen?) data file to the datastore
+
+### Python Data Wrangling:
+1. Students will pull data into Pandas and check it for consistency
+2. Students will repair anything inconsistent in the data if there is an inconsistency/error
 3. Each or one student will start a script called 'scw_june_teamnumber.py' with proper annotation at the beginning
-4. Student(s) will push this script to their repo
+4. Student(s) will push this script to their repo. If only one student starts the script, they will push it to the repo for their partner to pull it down.
 
-# Python Data Viz:
+### Python Data Viz:
 1. Each student works on their script making a plot of the data they are interested in (if need be we can assign the plot)
 2. Whichever student finishes first will push their script to the repo
 3. The other student, when they finish, will need to prepare to push and pull. They will then deal with any merge conflicts and push the script (which should now produce 2 plots when ran).
-4. The student that pushed first now pulls and deals with any merge conflicts so now both students have a script that produces 2 plots.
+4. The student that pushed first now pulls and deals with any merge conflicts (may ask them to modify the script in some way to cause a merge conflict) so now both students have a script that produces 2 plots.
 
-
-
-# Possible Data Sets:
+### Possible Data Sets:
 * Titanic: https://github.com/amercer1/titanic_data_exploration.git
 * GDP/Gapminder: http://www.gapminder.org/data/
 * 
