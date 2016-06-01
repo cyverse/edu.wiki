@@ -15,9 +15,9 @@ The workshop targets graduate students, postdocs, technicians, and faculty; unde
 
 * Automate repetitive tasks in the Unix shell.
 * Program in Python or R to make analyses reproducible.
-* Track, manage and share your work with Git.
-* Store and share your data on/through CyVerse’s Data Store or GitHub.
-* Analyze data using cloud computing.
+* Track, manage and share your work with Git/GitHub.
+* Store and share your data through CyVerse’s Data Store.
+* Analyze data using cloud computing through CyVerse's cloud Atmosphere.
 
 Workshop participation is free. Notes will be taken in an [etherpad](http://pad.software-carpentry.org/Data_Software_Carpentry_June11-12_2016_UA) which will be available to everyone
  
