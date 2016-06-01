@@ -3,9 +3,9 @@
 **Who:** Practicing and aspiring research scientists  
 **When:** Sat, 11 June - Sun, 12 June, 2016 (Two full days)  
 **Where:** UA Campus (exact location TBD)  
-**How:** Apply at [https://cyverse-dsc.eventbrite.com/](https://cyverse-dsc.eventbrite.com/)
-**Course Page:** [http://uhilgert.github.io/2016-06-11-Tucson/](http://uhilgert.github.io/2016-06-11-Tucson/)
-**Course EtherPad:**   [http://pad.software-carpentry.org/Data_Software_Carpentry_June11-12_2016_UA](http://pad.software-carpentry.org/Data_Software_Carpentry_June11-12_2016_UA)
+**How:** Apply at [https://cyverse-dsc.eventbrite.com/](https://cyverse-dsc.eventbrite.com/)  
+**Course Page:** [http://uhilgert.github.io/2016-06-11-Tucson/](http://uhilgert.github.io/2016-06-11-Tucson/)  
+**Course EtherPad:** [http://pad.software-carpentry.org/Data_Software_Carpentry_June11-12_2016_UA](http://pad.software-carpentry.org/Data_Software_Carpentry_June11-12_2016_UA)  
 
 As computing skills are becoming increasingly important and essential for researchers, the Software and Data Carpentry foundations ([http://software-carpentry.org/](http://software-carpentry.org/), [http://www.datacarpentry.org/](http://www.datacarpentry.org/)) have been playing major roles in professional development in practical and technical computing. Since 1998 volunteers have been teaching researchers in science, engineering, medicine, and related disciplines the essential computing skills they need to get more done in less time, and with less pain. 
  
