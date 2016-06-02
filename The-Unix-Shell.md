@@ -37,6 +37,7 @@ Attendees: Tania, Julian, Blake, Marnee
 ### Ideas
 
 - 00 Introducing shell
+  - Some emotional hook like Nelle's
 - 01 Files and directories: Most of this 
 - 02 Creating things: Most of this
 - 03 Pipes and filters: Maybe don't do `sort`, but `wc` might be useful
@@ -50,10 +51,15 @@ Attendees: Tania, Julian, Blake, Marnee
 - Find a file if you've forgotten where you've put it: `find . | grep titanic_data`
 - Use `curl` to download data
 
+- Maybe skip most of the examples
+
 ### TODOs
 
+- [ ] Watch the Unix Shell YouTube video
 - [ ] Talk to Andre about our plans so we don't duplicate effort, especially data-wrangling stuff. E.g. should we teach `grep` at all?
 - [ ] Does GitBash contain `curl`? Probably.
+- [ ] We will most likely use the data from the SWC Shell curriculum, instead of the Titanic set
+- [ ] Think about deleting `Desktop` directory from data
  
 
 
