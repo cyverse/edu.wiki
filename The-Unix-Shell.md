@@ -55,7 +55,7 @@ Attendees: Tania, Julian, Blake, Marnee
 - Find a file which contains a string
 - Find a file if you've forgotten where you've put it: `find . | grep titanic_data`
 - Use `curl` to download data
-- Skip 'Finding Things' and 'Shell Scripts'. If we are possibly not going to get to 'Shell Scripts', don't mention that we'll definitely get there.
+- Swap 'Finding Things' and 'Shell Scripts'. If there is a chance of not getting to 'Shell Scripts', don't mention that they will learn it.
 
 - Maybe skip most of the examples
 
