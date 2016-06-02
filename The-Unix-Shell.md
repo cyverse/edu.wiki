@@ -29,6 +29,34 @@
 - [ ] Talk to Uwe about how to demonstrate pushing data to the CyVerse Data Store using command line tools
 
 
+## Meeting Notes
+
+Date: 2016-06-01
+Attendees: Tania, Julian, Blake, Marnee
+
+### Ideas
+
+- 00 Introducing shell
+- 01 Files and directories: Most of this 
+- 02 Creating things: Most of this
+- 03 Pipes and filters: Maybe don't do `sort`, but `wc` might be useful
+- 04 Loops: No
+- 05 Scripts: Briefly
+- 06 Finding things: Most of this
+
+- Split CSV up by columns, as well as by attributes (female/male)
+- Search for a name
+- Find a file which contains a string
+- Find a file if you've forgotten where you've put it: `find . | grep titanic_data`
+- Use `curl` to download data
+
+### TODOs
+
+- [ ] Talk to Andre about our plans so we don't duplicate effort, especially data-wrangling stuff. E.g. should we teach `grep` at all?
+- [ ] Does GitBash contain `curl`? Probably.
+ 
+
+
 ## References
 
 - <https://github.com/resbaz/lessons/tree/master/shell>
