@@ -37,12 +37,17 @@ Attendees: Tania, Julian, Blake, Marnee
 ### Ideas
 
 - 00 Introducing shell
-  - Some emotional hook like Nelle's
+  - Some emotional hook like Nelle's to drag them in
 - 01 Files and directories: Most of this 
+  - Have the Windows Explorer or Mac Finder open while moving around to help them visualize where they are
 - 02 Creating things: Most of this
 - 03 Pipes and filters: Maybe don't do `sort`, but `wc` might be useful
+  - Neuron analogy for flow (input/output)
+  - Legos analogy vs pre-built toy (for shell scripts)
+  - Any other useful models/analogy?
 - 04 Loops: No
-- 05 Scripts: Briefly
+- 05 Shell Scripts: Briefly
+  - Swap with 06, and if there is not time for them to actually create a shell script, then just show them what one looks like, and what it can do.
 - 06 Finding things: Most of this
 
 - Split CSV up by columns, as well as by attributes (female/male)
@@ -50,6 +55,7 @@ Attendees: Tania, Julian, Blake, Marnee
 - Find a file which contains a string
 - Find a file if you've forgotten where you've put it: `find . | grep titanic_data`
 - Use `curl` to download data
+- Skip 'Finding Things' and 'Shell Scripts'. If we are possibly not going to get to 'Shell Scripts', don't mention that we'll definitely get there.
 
 - Maybe skip most of the examples
 
@@ -60,6 +66,13 @@ Attendees: Tania, Julian, Blake, Marnee
 - [ ] Does GitBash contain `curl`? Probably.
 - [ ] We will most likely use the data from the SWC Shell curriculum, instead of the Titanic set
 - [ ] Think about deleting `Desktop` directory from data
+- [ ] Read the 'Preparing to Teach' section at <http://swcarpentry.github.io/shell-novice/instructors.html>
+- [ ] Check if GitBash has the `nano` editor. Update: Blake thinks it does
+- [ ] Fork the `shell-novice` repository and start editing (JP)
+- [ ] Type this detailed plan up (JP)
+  - Email to Victor, Blake, Marnee, Uwe & Tania
+- [ ] Clear up with 
+
  
 
 
