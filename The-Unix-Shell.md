@@ -85,6 +85,7 @@ Attendees: Tania, Julian, Blake, Marnee
 - <http://swcarpentry.github.io/shell-novice/reference.html>
 - <http://swcarpentry.github.io/shell-novice/>
 - <http://explainshell.com/> - Very useful!
+- <http://unix.stackexchange.com/questions/158689/history-list-only-successfully-run-commands>
 - Shell Katas
   - <http://web.cs.sunyit.edu/~realemj/cs307/slides/CS_307_Fall_2014_03_IntroToShell.pdf>
   - <http://web.cs.sunyit.edu/~realemj/cs307/slides/CS_307_Fall_2014_EXAM_01_KATAS.pdf>
