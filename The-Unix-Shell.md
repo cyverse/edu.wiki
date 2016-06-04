@@ -71,7 +71,9 @@ Attendees: Tania, Julian, Blake, Marnee
 - [ ] Fork the `shell-novice` repository and start editing (JP)
 - [ ] Type this detailed plan up (JP)
   - Email to Victor, Blake, Marnee, Uwe & Tania
-- [ ] Clear up with 
+- [ ] History recorder
+  - <http://software-carpentry.org/blog/2015/05/instructor-debriefing-2015-04-28.html>
+  `export PROMPT_COMMAND="history 1 >> ~/Dropbox/Public/history.txt"`
 
  
 
