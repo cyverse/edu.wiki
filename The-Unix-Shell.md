@@ -74,8 +74,7 @@ Attendees: Tania, Julian, Blake, Marnee
 - [ ] History recorder
   - <http://software-carpentry.org/blog/2015/05/instructor-debriefing-2015-04-28.html>
   `export PROMPT_COMMAND="history 1 >> ~/Dropbox/Public/history.txt"`
-
- 
+  - <https://github.com/c-martinez/shellther>
 
 
 ## References
