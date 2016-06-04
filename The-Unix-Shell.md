@@ -81,6 +81,7 @@ Attendees: Tania, Julian, Blake, Marnee
 - <https://github.com/resbaz/lessons/tree/master/shell>
 - <http://swcarpentry.github.io/shell-novice/instructors.html>
 - <http://software-carpentry.org/blog/2015/03/teaching-tips.html>
+- <http://www.cs.toronto.edu/~shiva/cscb07/lectures/glass-facts-fallacies.html>
 - <http://software-carpentry.org/lessons/>
 - <http://swcarpentry.github.io/shell-novice/reference.html>
 - <http://swcarpentry.github.io/shell-novice/>
