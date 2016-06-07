@@ -10,7 +10,7 @@ Idealy the workflow will be such to cover the major topics:
 2. What is the datastore
 
 ### Introduce the capstone project
-1. Explain that what the capstone is: brining everything they've learned together on a new project
+1. Explain that what the capstone is: bringing everything they've learned together on a new project
   1. Brief overview of the capstone
     1. Commandline
     1. Data wrangling
@@ -44,5 +44,8 @@ Idealy the workflow will be such to cover the major topics:
 # Possible Data Sets:
 * Titanic: https://github.com/amercer1/titanic_data_exploration.git
 * GDP/Gapminder: http://www.gapminder.org/data/
+* R lesson Gapminder: http://tinyurl.com/qb83k3z
 * 
-* 
+
+# Temp Repo:
+* https://github.com/tjstruck/SCW_June_12_2016_dry_run_test.git
