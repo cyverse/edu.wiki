@@ -32,10 +32,8 @@ Idealy the workflow will be such to cover the major topics:
   5. Make sure the provider is "iPlant Cloud - Tucson", feel free to rename the project
   6. Coffee break?
 
-###Accessing the Atmosphere instance and getting the data
-1.
-
-### Commandline:
+### Commandline - Accessing the Atmosphere instance and getting the data:
+#Needs to be updated after dry run
 1. Each student will get an initial folder linked to a git repo and their partner
 2. Each student will pull in the data they are interested in using or are given for the capstone (depending on when we decide) and put in a folder they make called raw_data
 3. Students will check their data on the commandline to make sure it looks good. 
