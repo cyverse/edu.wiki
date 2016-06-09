@@ -5,20 +5,35 @@ I think for the capstone students will want to go through the majority of the pr
 
 Idealy the workflow will be such to cover the major topics:
 # Capstone Introduction:
-### Review/Introduce Atmosphere:
-1. What is atmosphere
-2. What is the datastore
-
-### Introduce the capstone project
 1. Explain that what the capstone is: bringing everything they've learned together on a new project
   1. Brief overview of the capstone
     1. Commandline
     1. Data wrangling
     1. Data visulaization
+1. What is atmosphere
+2. What is the datastore
 2. Explain+show how to get the data for the capstone
   1. Go into more detail with the below steps
 
+
 # Capstone Steps
+### Getting an instance on atmosphere
+1. Go to http://www.cyverse.org/atmosphere
+2. Under "**READY TO GET STARTED?**" click on "**LAUNCH ATMOSPHERE**"
+3. Log in to your CyVerse account
+4. Go to "**Projects**" found on the top bar
+  1. In the upper right, click on "**Create New Project**"
+  2. Give the project a name and description
+5. Click on the project
+  1. Click on new
+  2. Select "Instance"
+  3. Go to "Show All"
+  4. Search for "Software Carpentry" and click on the first instance
+  5. Make sure the provider is "iPlant Cloud - Tucson", feel free to rename the project
+  6. Coffee break?
+
+###Accessing the Atmosphere instance and getting the data
+1.
 
 ### Commandline:
 1. Each student will get an initial folder linked to a git repo and their partner
