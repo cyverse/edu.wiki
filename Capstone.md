@@ -33,7 +33,23 @@ Idealy the workflow will be such to cover the major topics:
   6. Coffee break?
 
 ### Commandline - Accessing the Atmosphere instance and getting the data:
-#Needs to be updated after dry run
+1. Open Shell and input "YOUR_USERNAME@INSTANCE_IP_ADDRESS"
+  1. Example: tjstruck@111.111.111
+2. Clone
+3. Navigate to your group folder
+  1. Split up groups
+4. Get Jupyter working
+5. Coffee break
+
+### Commandline - Local Instructions:
+
+6. Refreash - we need data
+  1. 
+4. iinit
+  1. credentials
+5. Do ils
+6. Go to Datastore
+
 1. Each student will get an initial folder linked to a git repo and their partner
 2. Each student will pull in the data they are interested in using or are given for the capstone (depending on when we decide) and put in a folder they make called raw_data
 3. Students will check their data on the commandline to make sure it looks good. 
