@@ -17,7 +17,7 @@ Idealy the workflow will be such to cover the major topics:
 
 
 # Capstone Steps
-### Getting an instance on atmosphere
+### Getting an instance on atmosphere (if not already done)
 1. Go to http://www.cyverse.org/atmosphere
 2. Under "**READY TO GET STARTED?**" click on "**LAUNCH ATMOSPHERE**"
 3. Log in to your CyVerse account
@@ -30,18 +30,28 @@ Idealy the workflow will be such to cover the major topics:
   3. Go to "Show All"
   4. Search for "Software Carpentry" and click on the first instance
   5. Make sure the provider is "iPlant Cloud - Tucson", feel free to rename the project
-  6. Coffee break?
 
-### Commandline - Accessing the Atmosphere instance and getting the data:
+### Git Collaborating (If doing group repo, and not class repo)
+1. Groups member A, go to: https://github.com/tjstruck/SCW_June_Capstone/tree/master
+2. Fork the repo
+3. Go to "Settings" -> "Collaborators" -> search for group member B's git username and click their name, then click "Add Collaborator"
+
+### Commandline - Atmosphere Set-Up:
 1. Open Shell and input "YOUR_USERNAME@INSTANCE_IP_ADDRESS"
   1. Example: tjstruck@111.111.111
-2. Clone
+2. Clone the group/class repo
+  1. git clone "URL_TO_GROUP_MEMBER_A_REPO"
 3. Navigate to your group folder
-  1. Split up groups
-4. Get Jupyter working
-5. Coffee break
-
-### Commandline - Local Instructions:
+  1. Group Member B make a file (touch command) use Git commands to add, commit, and push (may need to do Git push origin master) the file you just made
+  2. Groups member A do Git pull and make sure you now have a new file made by group member B.
+4. Get Jupyter working on the Atomosphere
+  1. Enter the command: jupyter notebook --no-browser
+  2. Open a new Shell/Terminal window
+    1. Enter: ssh -NL 8157:localhost:8888 YOUR_USERNAME_HERE@YOUR_IP_ADDRESS_HERE
+      1. This is your CyVerse username and the IP of your atmosphere instance
+    2. Enter your CyVerse password and you should be good, LEAVE THIS WINDOW OPEN
+  3. In an internet browser go to: http://localhost:8157
+    1. Jupyter notebook should now be open for you
 
 6. Refreash - we need data
   1. 
@@ -49,6 +59,13 @@ Idealy the workflow will be such to cover the major topics:
   1. credentials
 5. Do ils
 6. Go to Datastore
+
+
+### Commandline - Local Set-Up:
+2. Clone the group/class repo
+  1. git clone "URL_TO_GROUP_MEMBER_A_REPO"
+
+
 
 1. Each student will get an initial folder linked to a git repo and their partner
 2. Each student will pull in the data they are interested in using or are given for the capstone (depending on when we decide) and put in a folder they make called raw_data
