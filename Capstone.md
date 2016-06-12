@@ -43,8 +43,8 @@ Idealy the workflow will be such to cover the major topics:
 2. Clone the group/class repo
   1. git clone "URL_TO_GROUP_MEMBER_A_REPO"
 3. Navigate to your group folder
-  1. Group Member B make a script (touch command) use Git commands to add, commit, and push (may need to do Git push origin master) the file you just made
-  2. Groups member A do Git pull and make sure you now have a new file made by group member B.
+  1. Group Member A make a script (touch command) use Git commands to add, commit, and push (may need to do Git push origin master) the file you just made
+  2. Groups member B do Git pull and make sure you now have a new file made by group member A.
 
 4. Get Jupyter working on the Atomosphere
   1. Enter the command: jupyter notebook --no-browser
@@ -61,14 +61,26 @@ Idealy the workflow will be such to cover the major topics:
   1. host: data.iplantcollaborative.org
   2. port: 1247
   3. zone: iplant
-  4. username: <cyverse username>
-  5. password: <cyverse password>
+  4. username: cyverse username
+  5. password: cyverse password
 
 5. Do ils
 6. Group member B, go to Datastore
   1. Group member B, enter: iget /iplant/home/shared/workshop_material/SoftwareCarpentry/data/gapminder-FiveYearData.csv
   2. Group member B, make a directory for the data (mkdir)
-  3. Group member B, git add, commit, and push the data
+  3. Group member B, move (mv) gapminder data to data folder
+  3. Group member B, git add, commit, and push the gapminder data
+
+7. Explore the data!
+
+8. Group member A, pull
+
+9. Group member A, open Jupyter notebook
+  1. Open the scrip
+  2. Annotate the script
+  3. Initial script
+
+10. Make a figure with subplots A and B
 
 ### Commandline - Local Set-Up:
 1. Clone the group repo
