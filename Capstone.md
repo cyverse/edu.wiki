@@ -35,6 +35,7 @@ Idealy the workflow will be such to cover the major topics:
 1. Groups member A, go to: https://github.com/tjstruck/SCW_June_Capstone/tree/master
 2. Fork the repo
 3. Go to "Settings" -> "Collaborators" -> search for group member B's git username and click their name, then click "Add Collaborator"
+4. Group member B, accept the invite in the email that went to the email you signed up to Github with.
 
 ### Commandline - Atmosphere Set-Up:
 1. Open Shell and input "YOUR_USERNAME@INSTANCE_IP_ADDRESS"
@@ -42,8 +43,9 @@ Idealy the workflow will be such to cover the major topics:
 2. Clone the group/class repo
   1. git clone "URL_TO_GROUP_MEMBER_A_REPO"
 3. Navigate to your group folder
-  1. Group Member B make a file (touch command) use Git commands to add, commit, and push (may need to do Git push origin master) the file you just made
+  1. Group Member B make a script (touch command) use Git commands to add, commit, and push (may need to do Git push origin master) the file you just made
   2. Groups member A do Git pull and make sure you now have a new file made by group member B.
+
 4. Get Jupyter working on the Atomosphere
   1. Enter the command: jupyter notebook --no-browser
   2. Open a new Shell/Terminal window
@@ -56,13 +58,20 @@ Idealy the workflow will be such to cover the major topics:
 6. Refreash - we need data
   1. 
 4. iinit
-  1. credentials
-5. Do ils
-6. Go to Datastore
+  1. host: data.iplantcollaborative.org
+  2. port: 1247
+  3. zone: iplant
+  4. username: <cyverse username>
+  5. password: <cyverse password>
 
+5. Do ils
+6. Group member B, go to Datastore
+  1. Group member B, enter: iget /iplant/home/shared/workshop_material/SoftwareCarpentry/data/gapminder-FiveYearData.csv
+  2. Group member B, make a directory for the data (mkdir)
+  3. Group member B, git add, commit, and push the data
 
 ### Commandline - Local Set-Up:
-2. Clone the group/class repo
+1. Clone the group repo
   1. git clone "URL_TO_GROUP_MEMBER_A_REPO"
 
 
