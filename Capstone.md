@@ -56,7 +56,7 @@ Idealy the workflow will be such to cover the major topics:
     1. Jupyter notebook should now be open for you
 
 6. Refreash - we need data
-  1. 
+
 4. iinit
   1. host: data.iplantcollaborative.org
   2. port: 1247
@@ -64,7 +64,7 @@ Idealy the workflow will be such to cover the major topics:
   4. username: cyverse username
   5. password: cyverse password
 
-5. Do ils
+5. Group member B, enter: ils
 6. Group member B, go to Datastore
   1. Group member B, enter: iget /iplant/home/shared/workshop_material/SoftwareCarpentry/data/gapminder-FiveYearData.csv
   2. Group member B, make a directory for the data (mkdir)
@@ -76,9 +76,9 @@ Idealy the workflow will be such to cover the major topics:
 8. Group member A, pull
 
 9. Group member A, open Jupyter notebook
-  1. Open the scrip
-  2. Annotate the script
-  3. Initial script
+  1. Group member A, Open the scrip
+  2. Group member A, Annotate the script
+  3. Group member A, Initial script
 
 10. Make a figure with subplots A and B
 
