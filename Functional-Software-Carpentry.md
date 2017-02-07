@@ -8,6 +8,10 @@
 - <http://amtal.ca/2011/07/19/unix-pipes-pointless-functional-programming.html>
 - <http://trevorjim.com/awk-unix-and-functional-programming/>
 
+## Advanced topics
+
+- <https://github.com/ufora/ufora>
+
 ## Background reading
 
 - <http://blog.ploeh.dk/2016/03/18/functional-architecture-is-ports-and-adapters/>
