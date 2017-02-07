@@ -1,10 +1,17 @@
 ## AKA Leading people into the pit of success
 
-## Very Pertinent References
+## Functional Python
 
-- <http://coconut-lang.org/>
+- <https://docs.python.org/dev/howto/functional.html>
 - <https://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming>
+- <http://coconut-lang.org/>
+
+## Git is a functional data structure
+
 - <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
+
+## The Unix Shell should be taught as function composition
+
 - <http://amtal.ca/2011/07/19/unix-pipes-pointless-functional-programming.html>
 - <http://trevorjim.com/awk-unix-and-functional-programming/>
 
