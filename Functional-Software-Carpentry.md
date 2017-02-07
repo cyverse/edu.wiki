@@ -1,4 +1,4 @@
-## AKA Leading people into the pit of success
+## Leading people into the pit of success
 
 ## Functional Python
 
