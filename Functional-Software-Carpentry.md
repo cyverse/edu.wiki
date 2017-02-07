@@ -4,6 +4,7 @@
 
 - <https://docs.python.org/dev/howto/functional.html>
 - <https://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming>
+- <https://unpythonic.com/>
 - <http://coconut-lang.org/>
 
 ## Git is a functional data structure
