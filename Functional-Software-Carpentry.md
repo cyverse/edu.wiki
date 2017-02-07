@@ -22,6 +22,7 @@ See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github
 
 ## Background reading
 
+- <http://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf>
 - <http://blog.ploeh.dk/2016/03/18/functional-architecture-is-ports-and-adapters/>
 - <http://threedevsandamaybe.com/falling-into-the-pit-of-functional-success-with-jimmy-burrell/>
 - <http://blog.apterainc.com/bid/376700/Think-Like-A-Functional-Programmer-For-Better-Object-Oriented-Code>
