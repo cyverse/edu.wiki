@@ -14,3 +14,4 @@
 - <http://threedevsandamaybe.com/falling-into-the-pit-of-functional-success-with-jimmy-burrell/>
 - <http://blog.apterainc.com/bid/376700/Think-Like-A-Functional-Programmer-For-Better-Object-Oriented-Code>
 - <http://web.archive.org/web/*/http://web.mac.com/ben_moseley/frp/paper-v1_01.pdf>
+- <https://www.infoq.com/presentations/Simple-Made-Easy>
