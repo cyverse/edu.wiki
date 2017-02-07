@@ -1,0 +1,16 @@
+## AKA Leading people into the pit of success
+
+## Very Pertinent References
+
+- <http://coconut-lang.org/>
+- <https://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming>
+- <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
+- <http://amtal.ca/2011/07/19/unix-pipes-pointless-functional-programming.html>
+- <http://trevorjim.com/awk-unix-and-functional-programming/>
+
+## Background reading
+
+- <http://blog.ploeh.dk/2016/03/18/functional-architecture-is-ports-and-adapters/>
+- <http://threedevsandamaybe.com/falling-into-the-pit-of-functional-success-with-jimmy-burrell/>
+- <http://blog.apterainc.com/bid/376700/Think-Like-A-Functional-Programmer-For-Better-Object-Oriented-Code>
+- <http://web.archive.org/web/*/http://web.mac.com/ben_moseley/frp/paper-v1_01.pdf>
