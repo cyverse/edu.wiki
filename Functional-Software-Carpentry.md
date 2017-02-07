@@ -8,10 +8,6 @@
 - <http://amtal.ca/2011/07/19/unix-pipes-pointless-functional-programming.html>
 - <http://trevorjim.com/awk-unix-and-functional-programming/>
 
-## Advanced topics
-
-- <https://github.com/ufora/ufora>
-
 ## Background reading
 
 - <http://blog.ploeh.dk/2016/03/18/functional-architecture-is-ports-and-adapters/>
@@ -19,3 +15,13 @@
 - <http://blog.apterainc.com/bid/376700/Think-Like-A-Functional-Programmer-For-Better-Object-Oriented-Code>
 - <http://web.archive.org/web/*/http://web.mac.com/ben_moseley/frp/paper-v1_01.pdf>
 - <https://www.infoq.com/presentations/Simple-Made-Easy>
+- <http://www.defmacro.org/ramblings/fp.html>
+
+## Next steps - Functional Programming leads to parallelism
+
+- <https://wiki.python.org/moin/ParallelProcessing>
+- <https://github.com/ufora/ufora>
+- <https://blog.dominodatalab.com/simple-parallelization/>
+- <https://spark.apache.org/docs/latest/programming-guide.html>
+- <https://esa.github.io/pygmo/index.html>
+- <http://pyparallel.org/>
