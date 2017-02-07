@@ -1,4 +1,8 @@
-> _Leading people into the Pit of Success_
+## Leading people into the Pit of Success
+
+> Goal when teaching novices is to help them construct a usable mental model.
+
+See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github.io/instructor-training/reference/)
 
 ## Functional Python
 
