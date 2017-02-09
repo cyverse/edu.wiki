@@ -14,6 +14,7 @@ See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github
 ## Git is a functional data structure
 
 - <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
+- <http://eagain.net/articles/git-for-computer-scientists/>
 
 ## The Unix Shell should be taught as function composition
 
