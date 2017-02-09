@@ -11,6 +11,8 @@ See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github
 
 - <https://drivendata.github.io/cookiecutter-data-science/>
 - <http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424>
+- <http://kbroman.org/steps2rr/pages/organize.html>
+- <http://kbroman.org/dataorg/>
 
 ## The Unix Shell should be taught as function composition
 
