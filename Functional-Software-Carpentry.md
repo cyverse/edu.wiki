@@ -6,6 +6,8 @@ See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github
 
 ## Big picture: Your research data pipeline
 
+_Reproducibility and immutability go hand-in-hand_
+
 > **Data is immutable**  
 > Don't ever edit your raw data, especially not manually, and especially not in Excel. Don't overwrite your raw data. Don't save multiple versions of the raw data. Treat the data (and its format) as immutable. The code you write should move the raw data through a pipeline to your final analysis.
 
@@ -13,6 +15,7 @@ See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github
 - <http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424>
 - <http://kbroman.org/steps2rr/pages/organize.html>
 - <http://kbroman.org/dataorg/>
+- <http://www.datacarpentry.org/rr-intro/>
 
 ## The Unix Shell should be taught as function composition
 
