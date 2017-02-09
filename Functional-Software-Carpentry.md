@@ -4,6 +4,19 @@
 
 See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github.io/instructor-training/reference/)
 
+## Big picture: Your research data pipeline
+
+> **Data is immutable**  
+> Don't ever edit your raw data, especially not manually, and especially not in Excel. Don't overwrite your raw data. Don't save multiple versions of the raw data. Treat the data (and its format) as immutable. The code you write should move the raw data through a pipeline to your final analysis.
+
+- <https://drivendata.github.io/cookiecutter-data-science/>
+- <http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424>
+
+## The Unix Shell should be taught as function composition
+
+- <http://amtal.ca/2011/07/19/unix-pipes-pointless-functional-programming.html>
+- <http://trevorjim.com/awk-unix-and-functional-programming/>
+
 ## Functional Python
 
 - <https://docs.python.org/dev/howto/functional.html>
@@ -16,10 +29,9 @@ See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github
 - <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
 - <http://eagain.net/articles/git-for-computer-scientists/>
 
-## The Unix Shell should be taught as function composition
+## Summary
 
-- <http://amtal.ca/2011/07/19/unix-pipes-pointless-functional-programming.html>
-- <http://trevorjim.com/awk-unix-and-functional-programming/>
+It's turtles (functions) all the way down!
 
 ## Background reading
 
