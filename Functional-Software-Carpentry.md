@@ -24,7 +24,7 @@ _Reproducibility and immutability go hand-in-hand_
 
 ## Functional Python
 
-> "Yeah, small protocol steps resonate with bench scientists. Ants ain't got nothing on us." - Blake Joyce
+> "Yeah, small protocol steps resonate with bench scientists. Ants ain't got nothing on us." - Blake Joyce, PhD
 
 - <https://docs.python.org/dev/howto/functional.html>
 - <https://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming>
