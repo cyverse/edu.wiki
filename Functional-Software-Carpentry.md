@@ -1,8 +1,6 @@
 ## Leading people into the Pit of Success
 
-> Goal when teaching novices is to help them construct a usable mental model.
-
-See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github.io/instructor-training/reference/)
+> "Goal when teaching novices is to help them construct a usable mental model." - [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github.io/instructor-training/reference/)
 
 ## Big picture: Your research data pipeline
 
@@ -30,10 +28,11 @@ _Reproducibility and immutability go hand-in-hand_
 - <https://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming>
 - <https://unpythonic.com/>
 - <http://coconut-lang.org/>
+- <https://github.com/Eleonore9/from-python-to-clojure#functional-programming-in-python>
 
 ## Git is a functional data structure
 
-> Code is data. Don't modify your data in place. Don't modify your code in place.
+> Code is data. Just like you don't modify your data in place, you don't modify your code in place.
 
 - <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
 - <http://eagain.net/articles/git-for-computer-scientists/>
