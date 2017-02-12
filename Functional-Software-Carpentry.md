@@ -24,12 +24,16 @@ _Reproducibility and immutability go hand-in-hand_
 
 ## Functional Python
 
+> "Yeah, small protocol steps resonate with bench scientists. Ants ain't got nothing on us." - Blake Joyce
+
 - <https://docs.python.org/dev/howto/functional.html>
 - <https://maryrosecook.com/blog/post/a-practical-introduction-to-functional-programming>
 - <https://unpythonic.com/>
 - <http://coconut-lang.org/>
 
 ## Git is a functional data structure
+
+> Code is data. Don't modify your data in place. Don't modify your code in place.
 
 - <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
 - <http://eagain.net/articles/git-for-computer-scientists/>
