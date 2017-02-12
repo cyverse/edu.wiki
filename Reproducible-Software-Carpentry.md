@@ -20,7 +20,7 @@ _Reproducibility and immutability go hand-in-hand_
 - <http://amtal.ca/2011/07/19/unix-pipes-pointless-functional-programming.html>
 - <http://trevorjim.com/awk-unix-and-functional-programming/>
 
-## Functional Python
+## Reproducible Python
 
 > "Yeah, small protocol steps resonate with bench scientists. Ants ain't got nothing on us." - Blake Joyce, PhD
 
