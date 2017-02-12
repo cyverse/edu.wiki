@@ -29,7 +29,7 @@ _Reproducibility and immutability go hand-in-hand_
 - <https://unpythonic.com/>
 - <http://coconut-lang.org/>
 - <https://github.com/Eleonore9/from-python-to-clojure#functional-programming-in-python>
-- <https://github.com/kachayev/fn.py>
+- <https://github.com/tobgu/pyrsistent/>
 
 ## Git is a persistent data structure
 
