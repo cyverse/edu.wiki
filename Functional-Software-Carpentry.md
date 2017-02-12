@@ -29,13 +29,17 @@ _Reproducibility and immutability go hand-in-hand_
 - <https://unpythonic.com/>
 - <http://coconut-lang.org/>
 - <https://github.com/Eleonore9/from-python-to-clojure#functional-programming-in-python>
+- <https://github.com/kachayev/fn.py>
 
-## Git is a functional data structure
+## Git is a persistent data structure
 
-> Code is data. Just like you don't modify your data in place, you don't modify your code in place.
+> "In computing, a persistent data structure is a data structure that always preserves the previous version of itself when it is modified. Such data structures are effectively immutable, as their operations do not (visibly) update the structure in-place, but instead always yield a new updated structure." - [Persistent data structure, Wikipedia](https://en.wikipedia.org/wiki/Persistent_data_structure)
 
+- <https://en.wikipedia.org/wiki/Persistent_data_structure>
 - <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
 - <http://eagain.net/articles/git-for-computer-scientists/>
+
+> Remember: Code is data. Just like you don't modify your data in place, you don't modify your code in place.
 
 ## Summary
 
