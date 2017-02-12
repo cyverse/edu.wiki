@@ -9,7 +9,7 @@ See [Software Carpentry Instructor Training: Top Ten](https://swcarpentry.github
 _Reproducibility and immutability go hand-in-hand_
 
 > **Data is immutable**  
-> Don't ever edit your raw data, especially not manually, and especially not in Excel. Don't overwrite your raw data. Don't save multiple versions of the raw data. Treat the data (and its format) as immutable. The code you write should move the raw data through a pipeline to your final analysis.
+> "Don't ever edit your raw data, especially not manually, and especially not in Excel. Don't overwrite your raw data. Don't save multiple versions of the raw data. Treat the data (and its format) as immutable. The code you write should move the raw data through a pipeline to your final analysis." - [Cookiecutter Data Science](https://drivendata.github.io/cookiecutter-data-science/#data-is-immutable)
 
 - <https://drivendata.github.io/cookiecutter-data-science/>
 - <http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424>
