@@ -64,3 +64,4 @@ It's turtles (functions) all the way down!
 - <https://spark.apache.org/docs/latest/programming-guide.html>
 - <https://esa.github.io/pygmo/index.html>
 - <http://pyparallel.org/>
+- <http://people.duke.edu/~ccc14/sta-663/index.html>
