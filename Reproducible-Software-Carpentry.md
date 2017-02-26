@@ -55,6 +55,7 @@ It's turtles (functions) all the way down!
 - <http://web.archive.org/web/*/http://web.mac.com/ben_moseley/frp/paper-v1_01.pdf>
 - <https://www.infoq.com/presentations/Simple-Made-Easy>
 - <http://www.defmacro.org/ramblings/fp.html>
+- <https://www.gitbook.com/book/bids/the-practice-of-reproducible-research/details>
 
 ## Next steps - Functional Programming leads to parallelism
 
