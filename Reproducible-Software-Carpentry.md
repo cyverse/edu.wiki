@@ -39,6 +39,8 @@ _Reproducibility and immutability go hand-in-hand_
 - <https://en.wikipedia.org/wiki/Persistent_data_structure>
 - <https://blog.jayway.com/2013/03/03/git-is-a-purely-functional-data-structure/>
 - <http://eagain.net/articles/git-for-computer-scientists/>
+- <http://think-like-a-git.net/>
+- <https://speakerdeck.com/alicebartlett/git-for-humans>
 
 > Remember: Code is data. Just like you don't modify your data in place, you don't modify your code in place.
 
