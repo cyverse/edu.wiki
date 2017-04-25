@@ -61,6 +61,7 @@ It's turtles (functions) all the way down!
   - <https://www.practicereproducibleresearch.org/core-chapters/1-intro.html>
 - <http://www.annualreviews.org/doi/full/10.1146/annurev-statistics-060116-054104>
 - <http://think-like-a-git.net/resources.html>
+- <http://intermediate-and-advanced-software-carpentry.readthedocs.io/en/latest/index.html>
 
 ## Next steps - Functional Programming leads to parallelism
 
