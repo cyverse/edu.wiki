@@ -63,6 +63,7 @@ It's turtles (functions) all the way down!
 - <http://think-like-a-git.net/resources.html>
 - <http://intermediate-and-advanced-software-carpentry.readthedocs.io/en/latest/index.html>
 - [Functional architecture - The pits of success - Mark Seemann](https://www.youtube.com/watch?v=US8QG9I1XW0)
+- [Guide to Writing Testable Code](https://github.com/platform9/pf9-ui-plugin/blob/master/doc/writing-testable-code.md)
 
 ## Next steps - Functional Programming leads to parallelism
 
