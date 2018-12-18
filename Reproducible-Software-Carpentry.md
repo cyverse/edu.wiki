@@ -48,6 +48,8 @@ _Reproducibility and immutability go hand-in-hand_
 
 It's turtles (functions) all the way down!
 
+> Bottomless wonders come from simple rules repeated without end. - Benoit Mandelbrot
+
 ## Background reading
 
 - <http://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf>
