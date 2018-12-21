@@ -77,3 +77,7 @@ It's turtles (functions) all the way down!
 - <http://pyparallel.org/>
 - <http://people.duke.edu/~ccc14/sta-663/index.html>
 - [PLOTCON 2016: Matthew Rocklin, Visualizing Distributed Computations with Dask and Bokeh](https://www.youtube.com/watch?v=FTJwDeXkggU) (Visualize parallel computation to build intuition)
+
+## Future Alien Technology ™️ and Other Strange Things
+
+- <https://github.com/fractalide/fractalide>
