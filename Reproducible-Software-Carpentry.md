@@ -54,6 +54,7 @@ It's turtles (functions) all the way down!
 
 - <http://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf>
 - <http://blog.ploeh.dk/2016/03/18/functional-architecture-is-ports-and-adapters/>
+- <https://herbertograca.com/2017/09/14/ports-adapters-architecture/>
 - <http://threedevsandamaybe.com/falling-into-the-pit-of-functional-success-with-jimmy-burrell/>
 - <http://blog.apterainc.com/bid/376700/Think-Like-A-Functional-Programmer-For-Better-Object-Oriented-Code>
 - <http://web.archive.org/web/*/http://web.mac.com/ben_moseley/frp/paper-v1_01.pdf>
