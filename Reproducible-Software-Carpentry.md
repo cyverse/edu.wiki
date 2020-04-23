@@ -32,6 +32,10 @@ _Reproducibility and immutability go hand-in-hand_
 - <https://github.com/tobgu/pyrsistent/>
 - <https://github.com/pytoolz/toolz/>
 
+## R is a functional language
+
+- <https://adv-r.hadley.nz/fp.html>
+
 ## Git is a persistent data structure
 
 > "In computing, a persistent data structure is a data structure that always preserves the previous version of itself when it is modified. Such data structures are effectively immutable, as their operations do not (visibly) update the structure in-place, but instead always yield a new updated structure." - [Persistent data structure, Wikipedia](https://en.wikipedia.org/wiki/Persistent_data_structure)
